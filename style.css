@@ -1,0 +1,46 @@
+header {
+    background-color: #367588;
+    color: white;
+    padding: 20px 40px;
+    height: 110 px;
+    position: relative;
+    margin: 0;
+}
+
+.sobreMim h1 {
+    margin: 0;
+    font-size: 32px;
+    color: white;
+}
+
+.sobreMim p {
+    font-size: 20px;
+}
+
+.imagens {
+    position: absolute;
+    right: 40px;
+    bottom: -55px;
+    
+    display: flex;
+    gap: 10px;
+}
+
+.eu-image {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.eu-image-principal {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+main{
+    margin: auto;
+    background-color: white;
+    padding: 0 40px 40px 40px;
+}
